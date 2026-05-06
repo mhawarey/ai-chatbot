@@ -1,0 +1,42 @@
+{
+  "name": "speaking-chatbot",
+  "version": "1.0.0",
+  "description": "AI Chatbot with Speech Capabilities - By: Dr. Mosab Hawarey",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win",
+    "build:mac": "electron-builder --mac",
+    "build:linux": "electron-builder --linux"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^28.1.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.mosab.speaking-chatbot",
+    "productName": "Speaking AI Chatbot - By: Dr. Mosab Hawarey",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!dist/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "app/icon.ico"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "app/icon.icns"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "app/icon.png"
+    }
+  }
+}
